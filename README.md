@@ -14,5 +14,5 @@ automation code — bridging traditional QA with AI.
 case descriptions and generates ready-to-run automation scripts.
 
 ## 📫 Connect
-- LinkedIn: https://www.linkedin.com/in/voleti-rahul-01b1063b4/
+- LinkedIn: https://www.linkedin.com/in/rahul-voleti/
 - Email: rahulvoleti02@gmail.com
